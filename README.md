@@ -1,2 +1,2 @@
 # odin-recipes
-Creating HTML recipe page
+Creating HTML project to showcase my recipes
